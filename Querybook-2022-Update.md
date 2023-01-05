@@ -1,5 +1,3 @@
-# Querybook 2022 Update
-
 Following are the top new features we have added during the year 2022:
 
 - **Query Search**: Query executions are searchable now.
